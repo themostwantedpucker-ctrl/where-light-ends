@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Species {
+  id                 String   @id @default(uuid())
+  commonName         String
+  scientificName     String
+  kingdom            String
+  phylum             String
+  class              String
+  order              String
+  family             String
+  genus              String
+  species            String
+  conservationStatus String
+  averageSize        String
+  weight             String
+  habitat            String
+  minDepth           Float
+  maxDepth           Float
+  diet               String
+  predators          String
+  behavior           String
+  reproduction       String
+  interestingFacts   String
+  description        String
+  distributionMap    String
+  references         String
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}

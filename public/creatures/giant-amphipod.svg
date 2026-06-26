@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grid Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <line x1="50" y1="0" x2="50" y2="300" />
+    <line x1="150" y1="0" x2="150" y2="300" />
+    <line x1="250" y1="0" x2="250" y2="300" />
+    <line x1="350" y1="0" x2="350" y2="300" />
+    <line x1="0" y1="75" x2="400" y2="75" />
+    <line x1="0" y1="150" x2="400" y2="150" />
+    <line x1="0" y1="225" x2="400" y2="225" />
+  </g>
+
+  <!-- Supergiant Amphipod Outline -->
+  <g fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-opacity="0.8">
+    <!-- Segmented C-shaped body -->
+    <!-- Outer curved back -->
+    <path d="M 90,120 C 100,75 220,65 280,110 C 310,135 320,175 310,210 L 290,225" />
+    <!-- Inner belly curve -->
+    <path d="M 90,120 C 110,105 170,110 200,135 C 220,150 235,180 235,210 L 260,225" />
+    
+    <!-- Segment lines (10 segments) -->
+    <path d="M 125,97 Q 140,115 138,122" />
+    <path d="M 150,88 Q 165,115 160,125" />
+    <path d="M 175,82 Q 190,115 182,130" />
+    <path d="M 200,79 Q 215,115 204,138" />
+    <path d="M 225,82 Q 235,115 222,148" />
+    <path d="M 250,91 Q 255,120 238,162" />
+    <path d="M 270,103 Q 270,135 250,178" />
+    <path d="M 285,120 Q 280,150 258,192" />
+    <path d="M 298,142 Q 288,170 262,205" />
+    <path d="M 308,168 Q 295,190 262,218" />
+    
+    <!-- Shading of segmented parts -->
+    <path d="M 90,120 C 100,75 220,65 280,110 C 310,135 320,175 310,210 L 290,225 L 260,225 C 235,210 220,150 200,135 C 170,110 110,105 90,120 Z" fill="url(#bodyGrad)" fill-opacity="0.5"/>
+
+    <!-- Jointed Legs at the bottom/belly -->
+    <!-- Thoracic legs (pointing forward/down) -->
+    <path d="M 125,120 L 115,145 L 122,165" />
+    <path d="M 145,125 L 138,155 L 148,175" />
+    <path d="M 165,128 L 160,165 L 172,190" />
+    <path d="M 185,133 L 182,175 L 198,205" />
+
+    <!-- Pleopods / swimming legs (middle) -->
+    <path d="M 205,145 Q 200,175 190,195" stroke-dasharray="2,2"/>
+    <path d="M 220,155 Q 215,185 205,205" stroke-dasharray="2,2"/>
+    
+    <!-- Uropods / tail legs (pointing backward) -->
+    <path d="M 255,215 L 275,245 L 295,250" />
+    <path d="M 280,220 L 305,245 L 320,240" />
+
+    <!-- Tail telson -->
+    <path d="M 290,225 L 300,235 L 290,238 Z" />
+
+    <!-- Long sensory antennae (extending left from head) -->
+    <!-- Antenna 1 -->
+    <path d="M 90,120 C 60,110 30,115 10,125" />
+    <!-- Antenna 2 -->
+    <path d="M 90,120 C 70,140 40,160 20,175" />
+    <!-- Small secondary antennae -->
+    <path d="M 90,120 C 80,105 70,95 55,90" stroke-dasharray="3,3"/>
+    <path d="M 90,120 C 85,130 75,135 60,140" stroke-dasharray="3,3"/>
+  </g>
+
+  <!-- Tiny black compound eye -->
+  <ellipse cx="98" cy="116" rx="2" ry="3" fill="#0f172a"/>
+</svg>

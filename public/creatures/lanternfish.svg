@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%">
+  <defs>
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" />
+    </filter>
+
+    <!-- Dorsal Body Gradient -->
+    <linearGradient id="dorsal-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="30%" stop-color="#2E4053" />
+      <stop offset="70%" stop-color="#5B7C9C" />
+      <stop offset="100%" stop-color="#85929E" />
+    </linearGradient>
+
+    <!-- Ventral Body Gradient -->
+    <linearGradient id="ventral-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#E5E8E8" />
+      <stop offset="100%" stop-color="#B3B6B7" />
+    </linearGradient>
+
+    <!-- Fin Gradient -->
+    <linearGradient id="fin-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="100%" stop-color="#2E4053" />
+    </linearGradient>
+
+    <!-- Caudal Fin Gradients -->
+    <linearGradient id="fin-caudal-upper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="100%" stop-color="#3A5163" />
+    </linearGradient>
+    <linearGradient id="fin-caudal-lower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85929E" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <!-- Mouth Interior Gradient -->
+    <linearGradient id="mouth-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A2020" />
+      <stop offset="100%" stop-color="#1A0D0D" />
+    </linearGradient>
+
+    <!-- Iridescent Sheen Gradient -->
+    <linearGradient id="iridescent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FFFF" stop-opacity="0.2" />
+      <stop offset="40%" stop-color="#6C3483" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Spot Pattern 1 -->
+    <pattern id="whale-spots-1" width="120" height="80" patternUnits="userSpaceOnUse">
+      <!-- White/Blue Spots -->
+      <circle cx="10" cy="10" r="5" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="30" cy="15" r="7" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="70" cy="10" r="6" fill="#E8F8F5" opacity="0.8" />
+      <circle cx="100" cy="20" r="8" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="15" cy="50" r="6" fill="#FFFFFF" opacity="0.8" />
+      <circle cx="50" cy="55" r="5" fill="#E8F8F5" opacity="0.8" />
+      <circle cx="90" cy="50" r="7" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="40" cy="30" r="4" fill="#F1C40F" opacity="0.7" />
+      <circle cx="80" cy="70" r="5" fill="#FFFFFF" opacity="0.8" />
+      <!-- Connecting Stripes -->
+      <path d="M10,10 L30,15 M70,10 L100,20 M15,50 L50,55 M90,50 L100,20" stroke="#FFFFFF" stroke-width="3" opacity="0.8" fill="none" />
+      <path d="M30,15 L40,30 M100,20 L80,70 M50,55 L40,30 M90,50 L80,70" stroke="#85C1E9" stroke-width="2" opacity="0.7" fill="none" />
+    </pattern>
+
+    <!-- Spot Pattern 2 (To break repetition) -->
+    <pattern id="whale-spots-2" width="90" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="10" r="4" fill="#F1C40F" opacity="0.6" />
+      <circle cx="60" cy="15" r="6" fill="#FFFFFF" opacity="0.8" />
+      <circle cx="10" cy="40" r="5" fill="#FFFFFF" opacity="0.8" />
+      <circle cx="40" cy="40" r="7" fill="#E8F8F5" opacity="0.9" />
+      <circle cx="80" cy="30" r="5" fill="#FFFFFF" opacity="0.8" />
+      <circle cx="70" cy="50" r="6" fill="#FFFFFF" opacity="0.9" />
+      <path d="M20,10 L60,15 M10,40 L40,40 M60,15 L80,30 M70,50 L80,30" stroke="#FFFFFF" stroke-width="2" opacity="0.7" fill="none" />
+      <path d="M40,40 L60,15" stroke="#85C1E9" stroke-width="1.5" opacity="0.6" fill="none" />
+    </pattern>
+
+    <!-- Dorsal Clip Path -->
+    <clipPath id="dorsal-clip">
+      <path d="M 120 275 C 180 250, 280 240, 450 255 C 650 270, 850 310, 950 325 C 1000 330, 1040 330, 1050 330 C 1080 320, 1100 330, 1080 340 C 950 330, 750 300, 550 280 C 350 270, 220 280, 120 290 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- ================= WHALE SHARK ================= -->
+  <g id="whale-shark">
+    
+    <!-- Ground Drop Shadow -->
+    <ellipse cx="600" cy="500" rx="450" ry="40" fill="#000000" opacity="0.25" filter="url(#shadow-blur)" />
+
+    <!-- ====== BODY BASE ====== -->
+    <g id="body-base">
+      <!-- Main Silhouette -->
+      <path d="M 120 275 
+               C 180 250, 280 240, 450 255 
+               C 650 270, 850 310, 950 325 
+               C 1000 330, 1040 330, 1050 330 
+               C 1100 240, 1150 180, 1200 150 
+               C 1200 400, 1200 450, 1180 480 
+               C 1150 440, 1120 380, 1080 340 
+               C 1050 350, 1000 350, 950 340 
+               C 850 370, 650 380, 450 360 
+               C 280 340, 200 310, 120 290 Z" fill="url(#dorsal-grad)" />
+               
+      <!-- Ventral Overlay (White Belly) -->
+      <path d="M 120 275 
+               C 180 280, 220 285, 300 310 
+               C 400 340, 550 360, 700 370 
+               C 850 380, 950 370, 1050 345 
+               L 1050 330 
+               C 950 340, 750 350, 550 345 
+               C 350 335, 200 300, 120 290 Z" fill="url(#ventral-grad)" />
+
+      <!-- Countershading Transition Line -->
+      <path d="M 120 275 C 180 280, 220 285, 300 310 C 400 340, 550 360, 700 370 C 850 380, 950 370, 1050 345" stroke="#B0BEC5" stroke-width="2" fill="none" opacity="0.6" />
+    </g>
+
+    <!-- ====== IRIDESCENT SHEEN ====== -->
+    <g id="iridescent-sheen">
+      <path d="M 120 275 C 180 250, 280 240, 450 255 C 650 270, 850 310, 950 325 C 1000 330, 1040 330, 1050 330 C 1080 320, 1100 330, 1080 340 C 950 330, 750 300, 550 280 C 350 270, 220 280, 120 290 Z" fill="url(#iridescent)" />
+      <!-- Cheek Highlight -->
+      <path d="M 220 250 C 250 255, 280 270, 300 290 C 270 295, 240 280, 220 250 Z" fill="#FFFFFF" opacity="0.15" />
+    </g>
+
+    <!-- ====== SPOTS & STRIPES PATTERN (Dorsal Side) ====== -->
+    <g id="body-pattern">
+      <!-- Base Pattern Fill -->
+      <rect x="0" y="0" width="1200" height="600" fill="url(#whale-spots-1)" clip-path="url(#dorsal-clip)" />
+      <!-- Overlay Pattern Fill for variety -->
+      <rect x="0" y="0" width="1200" height="600" fill="url(#whale-spots-2)" clip-path="url(#dorsal-clip)" opacity="0.8" />
+      
+      <!-- Explicit Large Spots & Stripe Details (For realism) -->
+      <g fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9" stroke-linecap="round">
+        <!-- Head Stripes -->
+        <path d="M 140 270 L 160 280" />
+        <path d="M 160 265 L 175 275" />
+        <path d="M 180 260 L 200 270" />
+        <path d="M 200 255 L 220 265" />
+        <!-- Dorsal Ridge Stripes -->
+        <path d="M 500 255 L 520 265" />
+        <path d="M 550 260 L 570 270" />
+        <path d="M 650 275 L 670 285" />
+        <path d="M 750 290 L 770 300" />
+        <path d="M 850 305 L 870 315" />
+      </g>
+      
+      <g fill="#FFFFFF" opacity="0.9">
+        <!-- Head Large Spots -->
+        <circle cx="150" cy="265" r="6" />
+        <circle cx="175" cy="260" r="8" />
+        <circle cx="200" cy="255" r="7" />
+        <circle cx="230" cy="255" r="9" />
+        <circle cx="260" cy="260" r="6" />
+        <!-- Back Large Spots -->
+        <circle cx="450" cy="255" r="8" />
+        <circle cx="480" cy="250" r="6" />
+        <circle cx="550" cy="260" r="10" />
+        <circle cx="620" cy="270" r="7" />
+        <circle cx="680" cy="280" r="9" />
+        <circle cx="750" cy="295" r="8" />
+        <circle cx="820" cy="305" r="10" />
+        <circle cx="890" cy="315" r="7" />
+        <!-- Yellowish/Golden Spots -->
+        <circle cx="210" cy="260" r="5" fill="#F1C40F" opacity="0.8" />
+        <circle cx="380" cy="250" r="6" fill="#F1C40F" opacity="0.8" />
+        <circle cx="700" cy="285" r="5" fill="#F1C40F" opacity="0.8" />
+        <circle cx="780" cy="300" r="6" fill="#F1C40F" opacity="0.8" />
+      </g>
+    </g>
+
+    <!-- ====== DORSAL RIDGES ====== -->
+    <g id="dorsal-ridges" fill="none" stroke-linecap="round">
+      <!-- Ridge 1 (Highest) -->
+      <path d="M 300 245 C 500 255, 700 280, 900 315" stroke="#FFFFFF" stroke-width="4" opacity="0.4" />
+      <!-- Ridge 2 -->
+      <path d="M 310 250 C 500 265, 700 290, 900 325" stroke="#FFFFFF" stroke-width="3" opacity="0.3" />
+      <!-- Ridge 3 -->
+      <path d="M 320 255 C 500 275, 700 300, 900 335" stroke="#FFFFFF" stroke-width="2" opacity="0.2" />
+    </g>
+
+    <!-- ====== CAUDAL FIN (Tail) ====== -->
+    <g id="caudal-fin">
+      <!-- Upper Lobe -->
+      <path d="M 1050 330 C 1100 240, 1150 180, 1200 150 C 1170 190, 1130 260, 1080 320 Z" fill="url(#fin-caudal-upper)" />
+      <!-- Upper Lobe Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.4">
+        <path d="M 1055 330 Q 1100 280 1180 170" />
+        <path d="M 1060 330 Q 1110 290 1170 185" />
+        <path d="M 1065 330 Q 1120 300 1160 200" />
+        <path d="M 1070 330 Q 1130 310 1150 220" />
+        <path d="M 1050 330 Q 1090 270 1190 160" />
+      </g>
+      
+      <!-- Lower Lobe -->
+      <path d="M 1050 330 C 1120 380, 1150 450, 1180 480 C 1150 440, 1120 390, 1080 340 Z" fill="url(#fin-caudal-lower)" />
+      <!-- Lower Lobe Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.4">
+        <path d="M 1055 330 Q 1110 380 1170 460" />
+        <path d="M 1060 330 Q 1120 390 1160 450" />
+        <path d="M 1065 330 Q 1130 400 1150 440" />
+        <path d="M 1070 330 Q 1140 410 1140 430" />
+        <path d="M 1050 330 Q 1100 370 1180 470" />
+      </g>
+
+      <!-- Median Notch -->
+      <path d="M 1080 320 L 1080 340" stroke="#1A2530" stroke-width="4" fill="none" opacity="0.6" />
+      <path d="M 1078 325 L 1078 335" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.4" />
+    </g>
+
+    <!-- ====== CAUDAL PEDUNCLE KEELS ====== -->
+    <g id="peduncle-keels">
+      <path d="M 980 325 C 1000 330, 1020 330, 1040 330 L 1040 320 C 1020 320, 1000 320, 980 320 Z" fill="#1A2530" opacity="0.5" />
+      <path d="M 980 345 C 1000 340, 1020 340, 1040 340 L 1040 350 C 1020 350, 1000 350, 980 350 Z" fill="#FFFFFF" opacity="0.3" />
+    </g>
+
+    <!-- ====== SECOND DORSAL & ANAL FINS ====== -->
+    <g id="small-fins">
+      <!-- Second Dorsal Fin -->
+      <path d="M 860 310 C 870 290, 890 280, 900 290 C 895 300, 890 310, 910 310 Z" fill="url(#fin-grad)" />
+      <path d="M 865 310 Q 880 290 890 290" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.3" />
+      
+      <!-- Anal Fin -->
+      <path d="M 780 355 L 800 385 L 820 355 Z" fill="url(#fin-grad)" />
+      <path d="M 790 358 L 805 375" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== FIRST DORSAL FIN (Main) ====== -->
+    <g id="first-dorsal-fin">
+      <path d="M 550 270 C 570 180, 630 120, 670 130 C 650 180, 620 240, 620 270 Z" fill="url(#fin-grad)" />
+      <!-- Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.5">
+        <path d="M 560 270 Q 590 180 660 130" />
+        <path d="M 575 270 Q 600 190 650 140" />
+        <path d="M 590 270 Q 610 200 640 155" />
+        <path d="M 605 270 Q 620 220 630 180" />
+      </g>
+      <!-- Leading Edge Highlight -->
+      <path d="M 550 270 C 570 180, 630 120, 670 130" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== PELVIC FINS ====== -->
+    <g id="pelvic-fins">
+      <path d="M 640 350 L 660 380 L 680 350 Z" fill="url(#fin-grad)" />
+      <path d="M 645 353 L 660 375" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== PECTORAL FIN (Left Side) ====== -->
+    <g id="pectoral-fin">
+      <!-- Fin Base Shadow -->
+      <path d="M 430 310 C 440 310, 450 310, 460 315" stroke="#1A2530" stroke-width="6" fill="none" opacity="0.6" />
+      <!-- Main Fin -->
+      <path d="M 450 310 C 480 380, 530 430, 570 420 C 520 370, 480 330, 460 300 Z" fill="url(#fin-grad)" />
+      <!-- Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.5">
+        <path d="M 460 315 Q 500 380 550 420" />
+        <path d="M 465 320 Q 510 380 540 410" />
+        <path d="M 470 325 Q 520 380 530 400" />
+      </g>
+      <!-- Leading Edge Highlight -->
+      <path d="M 450 310 C 480 380, 530 430, 570 420" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== HEAD & FACE DETAILS ====== -->
+    <g id="head-details">
+      <!-- Mouth Interior -->
+      <path d="M 120 275 L 250 275 L 250 290 L 120 290 Z" fill="url(#mouth-grad)" />
+      <!-- Upper Jaw Line -->
+      <path d="M 120 275 L 250 275" stroke="#1A2530" stroke-width="3" fill="none" />
+      <!-- Lower Jaw Line -->
+      <path d="M 120 290 L 250 290" stroke="#1A2530" stroke-width="3" fill="none" />
+      
+      <!-- Mouth Corner / Crease -->
+      <path d="M 250 275 Q 255 282 250 290" stroke="#1A2530" stroke-width="2" fill="none" />
+
+      <!-- Eye -->
+      <g id="eye">
+        <!-- Eye Socket -->
+        <circle cx="260" cy="265" r="6" fill="#1A2530" opacity="0.6" />
+        <!-- Eye Globe -->
+        <circle cx="260" cy="265" r="4" fill="#000000" />
+        <!-- Catchlight -->
+        <circle cx="258" cy="263" r="2" fill="#FFFFFF" opacity="0.9" />
+        <circle cx="261" cy="266" r="0.8" fill="#FFFFFF" opacity="0.5" />
+      </g>
+
+      <!-- Nostrils -->
+      <g id="nostrils">
+        <ellipse cx="170" cy="278" rx="3" ry="1.5" fill="#1A2530" transform="rotate(-10 170 278)" />
+        <ellipse cx="180" cy="279" rx="3" ry="1.5" fill="#1A2530" transform="rotate(-10 180 279)" />
+      </g>
+
+      <!-- Ampullae of Lorenzini (Sensory Pores) -->
+      <g fill="#1A2530" opacity="0.5">
+        <circle cx="130" cy="272" r="1.5" />
+        <circle cx="140" cy="270" r="1.5" />
+        <circle cx="150" cy="268" r="1.5" />
+        <circle cx="160" cy="268" r="1.5" />
+        <circle cx="190" cy="270" r="1.5" />
+        <circle cx="200" cy="272" r="1.5" />
+      </g>
+
+      <!-- Gill Slits (5 Distinct Arcs) -->
+      <g id="gills" fill="none" stroke-linecap="round">
+        <!-- Slit 1 -->
+        <path d="M 360 245 Q 370 280 360 330" stroke="#0D1419" stroke-width="6" />
+        <path d="M 360 245 Q 370 280 360 330" stroke="#1A2530" stroke-width="3" />
+        <path d="M 358 248 Q 368 280 358 325" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+        <!-- Slit 2 -->
+        <path d="M 380 245 Q 390 280 380 330" stroke="#0D1419" stroke-width="6" />
+        <path d="M 380 245 Q 390 280 380 330" stroke="#1A2530" stroke-width="3" />
+        <path d="M 378 248 Q 388 280 378 325" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+        <!-- Slit 3 -->
+        <path d="M 400 245 Q 410 280 400 330" stroke="#0D1419" stroke-width="6" />
+        <path d="M 400 245 Q 410 280 400 330" stroke="#1A2530" stroke-width="3" />
+        <path d="M 398 248 Q 408 280 398 325" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+        <!-- Slit 4 -->
+        <path d="M 420 245 Q 430 280 420 330" stroke="#0D1419" stroke-width="6" />
+        <path d="M 420 245 Q 430 280 420 330" stroke="#1A2530" stroke-width="3" />
+        <path d="M 418 248 Q 428 280 418 325" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+        <!-- Slit 5 -->
+        <path d="M 440 245 Q 450 280 440 330" stroke="#0D1419" stroke-width="6" />
+        <path d="M 440 245 Q 450 280 440 330" stroke="#1A2530" stroke-width="3" />
+        <path d="M 438 248 Q 448 280 438 325" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+      </g>
+    </g>
+
+    <!-- ====== SCARS & TEXTURE ====== -->
+    <g id="scars" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3" stroke-linecap="round">
+      <!-- Dorsal Fin Scar -->
+      <path d="M 600 220 Q 610 230 605 240 T 620 250" />
+      <!-- Flank Scar -->
+      <path d="M 700 340 Q 720 350 715 360 T 740 365" />
+      <!-- Belly Scar -->
+      <path d="M 500 365 Q 515 370 510 375" stroke="#B3B6B7" opacity="0.5" />
+      <!-- Tail Peduncle Scar -->
+      <path d="M 950 335 Q 960 340 955 345" />
+    </g>
+
+    <!-- ====== REMORAS / PARASITES (Realism Enhancement) ====== -->
+    <g id="remoras" fill="#1A2530" opacity="0.8">
+      <!-- Remora 1 -->
+      <path d="M 350 350 Q 355 355 350 360 Q 345 355 350 350 Z" />
+      <path d="M 350 350 L 360 355 L 355 360 Z" fill="#000000" opacity="0.5" />
+      <!-- Remora 2 -->
+      <path d="M 480 365 Q 485 370 480 375 Q 475 370 480 365 Z" />
+      <path d="M 480 365 L 490 370 L 485 375 Z" fill="#000000" opacity="0.5" />
+    </g>
+
+    <!-- ====== SUBTLE BODY HIGHLIGHTS ====== -->
+    <g id="body-highlights" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.15" stroke-linecap="round">
+      <!-- Top back highlight -->
+      <path d="M 280 240 C 450 250, 650 270, 850 310" />
+      <!-- Head highlight -->
+      <path d="M 150 270 C 180 260, 220 255, 250 260" />
+    </g>
+
+  </g>
+</svg>

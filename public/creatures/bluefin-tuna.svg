@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%">
+  <defs>
+    <!-- Dorsal Body Gradient (Deep metallic blue) -->
+    <linearGradient id="body-dorsal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="30%" stop-color="#2E4053" />
+      <stop offset="70%" stop-color="#5B7C9C" />
+      <stop offset="100%" stop-color="#85929E" />
+    </linearGradient>
+
+    <!-- Ventral Body Gradient (Silvery white) -->
+    <linearGradient id="body-ventral" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#E5E8E8" />
+      <stop offset="100%" stop-color="#B3B6B7" />
+    </linearGradient>
+
+    <!-- Iridescent Sheen (Purple/Teal/Cyan glow) -->
+    <linearGradient id="iridescent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6C3483" stop-opacity="0.4" />
+      <stop offset="30%" stop-color="#00FFFF" stop-opacity="0.5" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#6C3483" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Dorsal Fin Gradient -->
+    <linearGradient id="fin-dorsal-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="100%" stop-color="#2E4053" />
+    </linearGradient>
+
+    <!-- Fin Gradients (Dark slate) -->
+    <linearGradient id="fin-pec-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E4053" />
+      <stop offset="100%" stop-color="#1A2530" />
+    </linearGradient>
+
+    <!-- Caudal Fin (Tail) Gradients -->
+    <linearGradient id="fin-caudal-upper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2530" />
+      <stop offset="100%" stop-color="#3A5163" />
+    </linearGradient>
+    <linearGradient id="fin-caudal-lower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85929E" />
+      <stop offset="100%" stop-color="#E5E8E8" />
+    </linearGradient>
+
+    <!-- Finlet Gradient (Yellow with dark edges) -->
+    <linearGradient id="finlet-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1C40F" />
+      <stop offset="60%" stop-color="#F9E79F" />
+      <stop offset="100%" stop-color="#1A2530" />
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eye-grad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F1C40F" />
+      <stop offset="60%" stop-color="#B7950B" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+  </defs>
+
+  <!-- ================= ATLANTIC BLUEFIN TUNA ================= -->
+  <g id="bluefin-tuna">
+    
+    <!-- ====== DROP SHADOW (For 3D Pop) ====== -->
+    <ellipse cx="600" cy="510" rx="400" ry="40" fill="#000000" opacity="0.15" />
+
+    <!-- ====== CAUDAL FIN (Tail) ====== -->
+    <g id="caudal-fin">
+      <!-- Upper Lobe -->
+      <path d="M 950 340 
+               C 990 300, 1040 240, 1120 220 
+               C 1080 260, 1040 300, 980 340 Z" fill="url(#fin-caudal-upper)" />
+      
+      <!-- Upper Lobe Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.4">
+        <path d="M 960 340 Q 1020 280 1110 230" />
+        <path d="M 965 340 Q 1025 290 1100 240" />
+        <path d="M 970 340 Q 1030 300 1090 250" />
+        <path d="M 975 340 Q 1035 310 1080 260" />
+        <path d="M 950 340 Q 1010 260 1120 210" />
+      </g>
+
+      <!-- Lower Lobe -->
+      <path d="M 950 340 
+               C 990 380, 1040 440, 1120 460 
+               C 1080 420, 1040 380, 980 340 Z" fill="url(#fin-caudal-lower)" />
+      
+      <!-- Lower Lobe Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.4">
+        <path d="M 960 340 Q 1020 400 1110 450" />
+        <path d="M 965 340 Q 1025 390 1100 440" />
+        <path d="M 970 340 Q 1030 380 1090 430" />
+        <path d="M 975 340 Q 1035 370 1080 420" />
+        <path d="M 950 340 Q 1010 420 1120 460" />
+      </g>
+
+      <!-- Median Notch / Keel -->
+      <path d="M 940 340 C 960 340, 980 340, 990 350" fill="none" stroke="#1A2530" stroke-width="3" opacity="0.6" />
+      <path d="M 940 340 C 960 338, 980 338, 990 345" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.4" />
+    </g>
+
+    <!-- ====== CAUDAL PEDUNCLE KEELS ====== -->
+    <g id="peduncle-keels">
+      <path d="M 880 320 C 900 325, 920 330, 940 340 L 940 330 C 920 315, 900 310, 880 315 Z" fill="#1A2530" opacity="0.6" />
+      <path d="M 880 360 C 900 355, 920 350, 940 340 L 940 350 C 920 365, 900 370, 880 365 Z" fill="#FFFFFF" opacity="0.4" />
+    </g>
+
+    <!-- ====== FINLETS ====== -->
+    <g id="finlets">
+      <!-- Dorsal Finlets -->
+      <polygon points="830,290 835,275 845,295" fill="url(#finlet-grad)" />
+      <polygon points="855,290 860,275 870,295" fill="url(#finlet-grad)" />
+      <polygon points="880,290 885,275 895,295" fill="url(#finlet-grad)" />
+      <polygon points="905,290 910,275 920,295" fill="url(#finlet-grad)" />
+      <polygon points="930,290 935,275 945,295" fill="url(#finlet-grad)" />
+      <polygon points="955,290 960,275 970,295" fill="url(#finlet-grad)" />
+      <polygon points="980,290 985,275 995,295" fill="url(#finlet-grad)" />
+
+      <!-- Ventral Finlets -->
+      <polygon points="830,370 835,385 845,365" fill="url(#finlet-grad)" />
+      <polygon points="855,370 860,385 870,365" fill="url(#finlet-grad)" />
+      <polygon points="880,370 885,385 895,365" fill="url(#finlet-grad)" />
+      <polygon points="905,370 910,385 920,365" fill="url(#finlet-grad)" />
+      <polygon points="930,370 935,385 945,365" fill="url(#finlet-grad)" />
+      <polygon points="955,370 960,385 970,365" fill="url(#finlet-grad)" />
+      <polygon points="980,370 985,385 995,365" fill="url(#finlet-grad)" />
+    </g>
+
+    <!-- ====== SECOND DORSAL & ANAL FINS ====== -->
+    <g id="dorsal-anal-fins">
+      <!-- 2nd Dorsal Fin -->
+      <path d="M 760 280 C 770 240, 780 225, 790 225 C 800 230, 820 270, 820 285 Z" fill="url(#fin-dorsal-grad)" />
+      <path d="M 765 280 Q 780 240 790 225" stroke="#5B7C9C" stroke-width="1.5" fill="none" opacity="0.5" />
+      
+      <!-- Anal Fin -->
+      <path d="M 730 370 C 740 400, 750 410, 760 410 C 770 405, 790 380, 790 365 Z" fill="url(#fin-dorsal-grad)" />
+      <path d="M 735 370 Q 750 400 760 410" stroke="#5B7C9C" stroke-width="1.5" fill="none" opacity="0.5" />
+    </g>
+
+    <!-- ====== FIRST DORSAL FIN (Main) ====== -->
+    <g id="first-dorsal-fin">
+      <path d="M 440 250 
+               C 450 170, 480 100, 510 90 
+               C 550 140, 600 240, 580 260 Z" fill="url(#fin-dorsal-grad)" />
+      <!-- Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.5">
+        <path d="M 460 245 Q 480 160 510 100" />
+        <path d="M 480 250 Q 500 170 525 115" />
+        <path d="M 500 252 Q 520 185 540 140" />
+        <path d="M 520 255 Q 540 200 560 170" />
+      </g>
+      <!-- Leading Edge Highlight -->
+      <path d="M 440 250 C 450 170, 480 100, 510 90" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== MAIN BODY ====== -->
+    <g id="main-body">
+      <!-- Dorsal Base (Top Half) -->
+      <path d="M 120 280 
+               C 180 220, 300 210, 450 230 
+               C 600 250, 760 270, 900 310 
+               C 920 310, 940 320, 950 340 
+               C 930 360, 910 370, 880 370 
+               C 720 380, 550 380, 400 360 
+               C 280 340, 180 320, 120 280 Z" fill="url(#body-dorsal)" />
+      
+      <!-- Ventral Base (Bottom Half - Silver Belly) -->
+      <path d="M 120 280 
+               C 180 320, 280 340, 400 360 
+               C 550 380, 720 380, 880 370 
+               C 920 370, 940 360, 950 340 
+               C 940 350, 920 370, 880 375 
+               C 700 390, 500 390, 350 370 
+               C 220 350, 150 310, 120 280 Z" fill="url(#body-ventral)" />
+      
+      <!-- Countershading Transition Line -->
+      <path d="M 120 280 C 180 320, 280 340, 400 360 C 550 380, 720 380, 880 370" stroke="#B3B6B7" stroke-width="2" fill="none" opacity="0.5" />
+    </g>
+
+    <!-- ====== IRIDESCENT SHEEN (Metallic Glow) ====== -->
+    <g id="iridescent-sheen">
+      <path d="M 120 280 
+               C 180 220, 300 210, 450 230 
+               C 600 250, 760 270, 900 310 
+               L 880 330 
+               C 720 290, 550 260, 400 245 
+               C 280 235, 180 240, 120 280 Z" fill="url(#iridescent)" />
+      <!-- Cheek Highlight -->
+      <path d="M 180 230 C 200 235, 220 240, 240 250 C 220 260, 200 265, 180 260 Z" fill="#FFFFFF" opacity="0.2" />
+    </g>
+
+    <!-- ====== LATERAL LINE ====== -->
+    <g id="lateral-line">
+      <path d="M 260 250 C 450 280, 650 305, 800 320 C 850 325, 890 330, 920 340" fill="none" stroke="#1A2530" stroke-width="3" opacity="0.6" />
+      <path d="M 260 249 C 450 279, 650 304, 800 319 C 850 324, 890 329, 920 339" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.4" />
+    </g>
+
+    <!-- ====== PELVIC FINS ====== -->
+    <g id="pelvic-fins">
+      <!-- Pelvic Fin 1 (Rear) -->
+      <path d="M 480 355 L 490 375 L 500 355 Z" fill="url(#fin-pec-grad)" />
+      <!-- Pelvic Fin 2 (Front) -->
+      <path d="M 490 360 L 500 380 L 510 360 Z" fill="url(#fin-pec-grad)" />
+      <path d="M 485 358 L 495 375 L 505 358" stroke="#1A2530" stroke-width="1.5" fill="none" opacity="0.6" />
+    </g>
+
+    <!-- ====== PECTORAL FIN ====== -->
+    <g id="pectoral-fin">
+      <!-- Fin Base Shadow / Slot -->
+      <path d="M 380 300 C 390 300, 400 300, 410 305" stroke="#1A2530" stroke-width="4" fill="none" opacity="0.8" />
+      <!-- Main Pectoral Fin -->
+      <path d="M 390 300 L 440 365 L 460 360 C 430 335, 410 320, 390 300 Z" fill="url(#fin-pec-grad)" />
+      <!-- Fin Rays -->
+      <g stroke="#1A2530" stroke-width="2" fill="none" opacity="0.5">
+        <path d="M 395 305 Q 420 340 450 360" />
+        <path d="M 400 310 Q 425 345 455 355" />
+      </g>
+      <!-- Fin Highlight -->
+      <path d="M 390 300 L 440 365" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.3" />
+    </g>
+
+    <!-- ====== HEAD & FACE DETAILS ====== -->
+    <g id="head-details">
+      <!-- Mouth (Lower Jaw) -->
+      <path d="M 120 280 C 140 290, 160 300, 180 310" fill="none" stroke="#1A2530" stroke-width="2.5" />
+      <path d="M 120 280 C 135 282, 150 286, 160 290" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.4" />
+      
+      <!-- Upper Jaw Line -->
+      <path d="M 120 275 C 135 272, 150 270, 160 275" fill="none" stroke="#1A2530" stroke-width="2" opacity="0.6" />
+
+      <!-- Eye -->
+      <g id="eye">
+        <!-- Eye Socket -->
+        <ellipse cx="215" cy="250" rx="9" ry="7" fill="#1A2530" opacity="0.6" />
+        <!-- Eye Globe -->
+        <circle cx="215" cy="250" r="6" fill="url(#eye-grad)" />
+        <!-- Pupil -->
+        <circle cx="215" cy="250" r="3.5" fill="#000000" />
+        <!-- Catchlight -->
+        <circle cx="213" cy="248" r="2.5" fill="#FFFFFF" opacity="0.9" />
+        <circle cx="216" cy="251" r="1" fill="#FFFFFF" opacity="0.5" />
+        <!-- Eye Crease -->
+        <path d="M 205 245 Q 215 240 225 248" fill="none" stroke="#1A2530" stroke-width="2" opacity="0.5" />
+      </g>
+
+      <!-- Nostril -->
+      <g id="nostril">
+        <ellipse cx="150" cy="275" rx="3" ry="1.5" fill="#1A2530" transform="rotate(-15 150 275)" />
+        <ellipse cx="148" cy="277" rx="2" ry="1" fill="#1A2530" transform="rotate(-25 148 277)" />
+      </g>
+
+      <!-- Ampullae of Lorenzini (Sensory Pores) -->
+      <g fill="#1A2530" opacity="0.5">
+        <circle cx="135" cy="265" r="1.5" />
+        <circle cx="145" cy="260" r="1.5" />
+        <circle cx="155" cy="258" r="1.5" />
+        <circle cx="165" cy="255" r="1.5" />
+        <circle cx="175" cy="255" r="1.5" />
+        <circle cx="185" cy="258" r="1.5" />
+      </g>
+
+      <!-- Operculum (Gill Cover) -->
+      <g id="operculum">
+        <path d="M 240 230 C 260 255, 260 285, 240 315" fill="none" stroke="#1A2530" stroke-width="3" opacity="0.6" />
+        <path d="M 245 235 C 262 258, 262 282, 242 310" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.3" />
+        <!-- Gill Slit Creases -->
+        <path d="M 250 250 Q 255 260 245 270" fill="none" stroke="#1A2530" stroke-width="2" opacity="0.4" />
+        <path d="M 255 260 Q 260 270 250 280" fill="none" stroke="#1A2530" stroke-width="2" opacity="0.4" />
+      </g>
+    </g>
+
+    <!-- ====== CORSELECT (Scaly Shoulder Patch) ====== -->
+    <g id="corselet">
+      <path d="M 250 235 C 300 245, 360 270, 390 300 C 340 330, 280 325, 250 315 Z" fill="#3A5163" opacity="0.4" />
+      <!-- Corselet Scale Texture (Cross-hatching) -->
+      <g stroke="#1A2530" stroke-width="1" fill="none" opacity="0.3">
+        <path d="M 260 250 L 280 260 M 270 260 L 290 270 M 280 270 L 300 280 M 290 280 L 310 290 M 300 290 L 320 300" />
+        <path d="M 260 260 L 280 250 M 270 270 L 290 260 M 280 280 L 300 270 M 290 290 L 310 280 M 300 300 L 320 290" />
+        <path d="M 270 240 L 290 260 M 280 250 L 300 270 M 290 260 L 310 280 M 300 270 L 320 290 M 310 280 L 330 300" />
+      </g>
+    </g>
+
+    <!-- ====== CAUDAL PEDUNCLE SCUTES ====== -->
+    <g id="scutes" fill="#1A2530" opacity="0.7">
+      <!-- Top Scutes -->
+      <polygon points="860,315 865,320 870,315" />
+      <polygon points="870,317 875,322 880,317" />
+      <polygon points="880,319 885,324 890,319" />
+      <polygon points="890,321 895,326 900,321" />
+      <!-- Bottom Scutes -->
+      <polygon points="860,345 865,340 870,345" />
+      <polygon points="870,343 875,338 880,343" />
+      <polygon points="880,341 885,336 890,341" />
+      <polygon points="890,339 895,334 900,339" />
+    </g>
+
+    <!-- ====== SCARS & TEXTURE (Realism Enhancement) ====== -->
+    <g id="scars" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3" stroke-linecap="round">
+      <!-- Flank Scar -->
+      <path d="M 500 295 Q 515 305 510 315 T 530 320" />
+      <!-- Back Scar -->
+      <path d="M 650 265 Q 660 270 665 260 T 680 265" />
+      <!-- Belly Scar -->
+      <path d="M 600 375 Q 610 380 615 370" stroke="#B3B6B7" opacity="0.4" />
+      <!-- Peduncle Scar -->
+      <path d="M 820 330 Q 830 335 835 325" />
+    </g>
+
+  </g>
+</svg>

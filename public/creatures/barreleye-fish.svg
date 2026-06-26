@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fishGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Grid Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <line x1="50" y1="0" x2="50" y2="300" />
+    <line x1="150" y1="0" x2="150" y2="300" />
+    <line x1="250" y1="0" x2="250" y2="300" />
+    <line x1="350" y1="0" x2="350" y2="300" />
+    <line x1="0" y1="75" x2="400" y2="75" />
+    <line x1="0" y1="150" x2="400" y2="150" />
+    <line x1="0" y1="225" x2="400" y2="225" />
+  </g>
+
+  <!-- Fish Body and Fins -->
+  <g fill="none" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.7">
+    <!-- Tail Fin -->
+    <path d="M 330,150 L 360,110 L 350,150 L 360,190 Z" />
+    
+    <!-- Pectoral, Pelvic & Anal Fins -->
+    <path d="M 180,180 Q 190,210 170,225 Q 165,210 180,180" />
+    <path d="M 230,175 Q 240,205 225,215 Q 220,200 230,175" />
+    <path d="M 270,170 Q 285,190 280,195 Q 270,180 270,170" />
+    <path d="M 280,120 Q 295,100 290,95 Q 275,110 280,120" />
+    
+    <!-- Main Body -->
+    <path d="M 100,150 Q 150,110 220,115 T 330,150 Q 300,180 220,175 T 100,150" fill="url(#fishGrad)"/>
+    
+    <!-- Gills line -->
+    <path d="M 145,120 Q 155,150 145,170" />
+  </g>
+
+  <!-- Transparent Head Dome -->
+  <g fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.8">
+    <path d="M 100,150 Q 95,115 115,100 Q 135,90 150,105 Q 160,120 160,135 Q 160,150 145,155 Z" fill="#38bdf8" fill-opacity="0.15"/>
+    <path d="M 100,150 Q 115,130 145,130" stroke-dasharray="2,2"/>
+  </g>
+
+  <!-- Glowing Green Tubular Eyes looking UPWARD -->
+  <g filter="url(#glow)">
+    <!-- Eye 1 -->
+    <rect x="115" y="105" width="10" height="22" rx="4" transform="rotate(-10 120 115)" fill="#4ade80" fill-opacity="0.8"/>
+    <circle cx="120" cy="108" r="4" fill="#ffffff"/>
+    
+    <!-- Eye 2 -->
+    <rect x="135" y="110" width="10" height="22" rx="4" transform="rotate(-5 140 120)" fill="#4ade80" fill-opacity="0.8"/>
+    <circle cx="140" cy="113" r="4" fill="#ffffff"/>
+    
+    <!-- General head glow -->
+    <circle cx="130" cy="125" r="25" fill="url(#greenGlow)" />
+  </g>
+
+  <!-- Snout & Mouth -->
+  <path d="M 100,150 Q 85,153 95,160 Q 105,165 112,158" fill="none" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.7"/>
+</svg>

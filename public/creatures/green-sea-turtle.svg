@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Shell Base Gradient -->
+    <linearGradient id="shell-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e6330" />
+      <stop offset="40%" stop-color="#384520" />
+      <stop offset="100%" stop-color="#1f2e11" />
+    </linearGradient>
+
+    <!-- Scute Highlight Gradients -->
+    <radialGradient id="scute-glow-c1" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#8ba650" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#5a7030" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#2e3b15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="scute-glow-c2" cx="40%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#8ba650" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#5a7030" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#2e3b15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="scute-glow-c3" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#8ba650" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#5a7030" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#2e3b15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="scute-glow-c4" cx="60%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#8ba650" stop-opacity="0.7" />
+      <stop offset="70%" stop-color="#5a7030" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#2e3b15" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Skin Gradients -->
+    <linearGradient id="head-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#627a3b" />
+      <stop offset="50%" stop-color="#455729" />
+      <stop offset="100%" stop-color="#2d3818" />
+    </linearGradient>
+    
+    <linearGradient id="flipper-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#586e35" />
+      <stop offset="70%" stop-color="#3a4a22" />
+      <stop offset="100%" stop-color="#1f2c10" />
+    </linearGradient>
+
+    <linearGradient id="flipper-hind" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5e2b" />
+      <stop offset="100%" stop-color="#1f2c10" />
+    </linearGradient>
+
+    <!-- Plastron (Belly) Gradient -->
+    <linearGradient id="plastron-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4c096" />
+      <stop offset="40%" stop-color="#f2e8c9" />
+      <stop offset="100%" stop-color="#a38c5b" />
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eye-grad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#5a4a2c" />
+      <stop offset="60%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+  </defs>
+
+  <!-- ================= TURTLE GROUP ================= -->
+  <g id="green-sea-turtle">
+    
+    <!-- ====== BACK FLIPPER (Hind) ====== -->
+    <g id="back-flipper">
+      <path d="M 550 300 C 640 320, 720 370, 740 400 C 730 415, 690 415, 650 390 C 630 405, 590 370, 560 340 Z" fill="url(#flipper-hind)" />
+      <!-- Hind Flipper Details & Scales -->
+      <path d="M 580 330 Q 620 350 680 380" stroke="#1f2c10" stroke-width="2" fill="none" opacity="0.6" />
+      <path d="M 600 340 Q 640 360 700 385" stroke="#2e3b1c" stroke-width="1.5" fill="none" opacity="0.4" />
+    </g>
+
+    <!-- ====== TAIL ====== -->
+    <g id="tail">
+      <path d="M 580 310 C 630 320, 660 330, 670 345 C 650 345, 610 335, 590 325 Z" fill="url(#head-skin)" />
+      <!-- Tail Claw / Scale -->
+      <path d="M 670 345 L 675 350 L 665 350 Z" fill="#a38c5b" opacity="0.8" />
+    </g>
+
+    <!-- ====== PLASTRON (Belly) ====== -->
+    <g id="plastron">
+      <path d="M 230 330 C 320 385, 480 385, 570 330 C 480 410, 320 410, 230 330 Z" fill="url(#plastron-grad)" />
+      <!-- Plastron Seams (Bridges) -->
+      <path d="M 270 350 L 290 380" stroke="#8c7336" stroke-width="2" fill="none" opacity="0.6" />
+      <path d="M 360 370 L 360 395" stroke="#8c7336" stroke-width="2" fill="none" opacity="0.6" />
+      <path d="M 440 370 L 440 395" stroke="#8c7336" stroke-width="2" fill="none" opacity="0.6" />
+      <path d="M 530 350 L 510 380" stroke="#8c7336" stroke-width="2" fill="none" opacity="0.6" />
+    </g>
+
+    <!-- ====== CARAPACE (Main Shell) ====== -->
+    <g id="carapace">
+      <!-- Shell Base -->
+      <path d="M 220 280 C 180 230, 220 140, 400 150 C 580 140, 620 230, 580 320 C 550 360, 300 360, 220 280 Z" fill="url(#shell-base)" />
+      
+      <!-- Shell 3D Overlay (Shadow on bottom right) -->
+      <path d="M 400 150 C 580 140, 620 230, 580 320 C 550 360, 300 360, 220 280 C 300 320, 520 300, 570 200 Z" fill="#0d1405" opacity="0.6" />
+      
+      <!-- Shell 3D Overlay (Highlight on top left) -->
+      <path d="M 220 280 C 180 230, 220 140, 400 150 C 300 160, 240 220, 260 290 Z" fill="#ffffff" opacity="0.1" />
+
+      <!-- Marginal Scutes (Bottom Edge Scallops) -->
+      <g fill="none" stroke="#1a260d" stroke-width="3" opacity="0.8">
+        <path d="M 230 280 Q 250 340 270 350 Q 290 360 310 365" />
+        <path d="M 310 365 Q 330 370 350 375 Q 370 380 390 380" />
+        <path d="M 390 380 Q 410 380 430 380 Q 450 380 470 375" />
+        <path d="M 470 375 Q 490 370 510 360 Q 530 350 550 340" />
+        <path d="M 550 340 Q 570 330 580 320" />
+      </g>
+      <g fill="none" stroke="#5a7030" stroke-width="1.5" opacity="0.5">
+        <path d="M 232 282 Q 252 342 272 352 Q 292 362 312 367" />
+        <path d="M 312 367 Q 332 372 352 377 Q 372 382 392 382" />
+        <path d="M 392 382 Q 412 382 432 382 Q 452 382 472 377" />
+        <path d="M 472 377 Q 492 372 512 362 Q 532 352 552 342" />
+        <path d="M 552 342 Q 572 332 582 322" />
+      </g>
+
+      <!-- ====== SCUTES (Shell Plates) ====== -->
+      
+      <!-- Costal Scute 1 (Front Side) -->
+      <g id="costal-c1">
+        <path d="M 280 180 C 320 190, 370 230, 360 320 C 330 370, 260 380, 230 330 C 210 280, 230 200, 280 180 Z" fill="url(#scute-glow-c1)" />
+        <!-- Radiating Pattern -->
+        <g stroke="#8ba650" stroke-width="2" fill="none" opacity="0.6">
+          <path d="M 280 250 L 250 200 M 280 250 L 260 220 M 280 250 L 240 260 M 280 250 L 250 300 M 280 250 L 280 340 M 280 250 L 310 330 M 280 250 L 330 280 M 280 250 L 310 230" />
+          <path d="M 280 250 L 270 180 M 280 250 L 300 350" stroke-width="1" opacity="0.4" />
+        </g>
+      </g>
+
+      <!-- Costal Scute 2 (Mid-Front) -->
+      <g id="costal-c2">
+        <path d="M 350 170 C 400 180, 450 230, 450 330 C 430 380, 370 390, 340 350 C 320 300, 340 200, 350 170 Z" fill="url(#scute-glow-c2)" />
+        <!-- Radiating Pattern -->
+        <g stroke="#8ba650" stroke-width="2" fill="none" opacity="0.6">
+          <path d="M 380 250 L 400 200 M 380 250 L 430 230 M 380 250 L 420 300 M 380 250 L 360 300 M 380 250 L 350 240 M 380 250 L 380 330 M 380 250 L 340 280 M 380 250 L 390 180" />
+          <path d="M 380 250 L 410 350 M 380 250 L 370 170" stroke-width="1" opacity="0.4" />
+        </g>
+      </g>
+
+      <!-- Costal Scute 3 (Mid-Back) -->
+      <g id="costal-c3">
+        <path d="M 430 170 C 480 180, 530 230, 530 330 C 510 370, 460 380, 430 350 C 400 300, 420 200, 430 170 Z" fill="url(#scute-glow-c3)" />
+        <!-- Radiating Pattern -->
+        <g stroke="#8ba650" stroke-width="2" fill="none" opacity="0.5">
+          <path d="M 480 250 L 500 200 M 480 250 L 520 240 M 480 250 L 510 300 M 480 250 L 460 300 M 480 250 L 450 240 M 480 250 L 480 330 M 480 250 L 440 280 M 480 250 L 490 180" />
+          <path d="M 480 250 L 500 350 M 480 250 L 470 170" stroke-width="1" opacity="0.4" />
+        </g>
+      </g>
+
+      <!-- Costal Scute 4 (Back Side) -->
+      <g id="costal-c4">
+        <path d="M 510 180 C 560 200, 590 260, 580 320 C 560 350, 520 360, 500 340 C 480 300, 490 210, 510 180 Z" fill="url(#scute-glow-c4)" />
+        <!-- Radiating Pattern -->
+        <g stroke="#8ba650" stroke-width="2" fill="none" opacity="0.5">
+          <path d="M 550 250 L 570 210 M 550 250 L 580 260 M 550 250 L 570 300 M 550 250 L 530 300 M 550 250 L 520 250 M 550 250 L 550 320" />
+        </g>
+      </g>
+
+      <!-- Vertebral Scutes (Top Ridge) -->
+      <g id="vertebral-scutes">
+        <path d="M 250 200 C 290 180, 330 180, 340 210 C 320 230, 270 230, 250 200 Z" fill="#4e6330" />
+        <path d="M 330 180 C 380 160, 420 170, 430 200 C 410 230, 360 220, 330 180 Z" fill="#526534" />
+        <path d="M 420 170 C 470 160, 510 170, 520 200 C 500 230, 450 220, 420 170 Z" fill="#4a5c2c" />
+        <path d="M 510 180 C 550 180, 580 200, 580 230 C 560 240, 530 230, 510 180 Z" fill="#3e4d22" />
+        
+        <!-- Vertebral Highlights -->
+        <path d="M 255 195 C 290 185, 320 185, 335 205" stroke="#8ba650" stroke-width="2" fill="none" opacity="0.7" />
+        <path d="M 335 185 C 380 165, 410 175, 425 195" stroke="#8ba650" stroke-width="2" fill="none" opacity="0.7" />
+        <path d="M 425 175 C 470 165, 505 175, 515 195" stroke="#8ba650" stroke-width="2" fill="none" opacity="0.7" />
+        <path d="M 515 185 C 545 185, 575 195, 575 225" stroke="#8ba650" stroke-width="2" fill="none" opacity="0.7" />
+      </g>
+
+      <!-- Barnacles on Shell -->
+      <g id="barnacles" fill="#d2d2d2">
+        <!-- Cluster 1 -->
+        <circle cx="310" cy="185" r="5" fill="#e0e0e0" />
+        <circle cx="315" cy="190" r="4" fill="#b0b0b0" />
+        <circle cx="305" cy="190" r="3" fill="#c0c0c0" />
+        <circle cx="310" cy="195" r="2" fill="#a0a0a0" />
+        <!-- Cluster 2 -->
+        <circle cx="490" cy="190" r="6" fill="#e0e0e0" />
+        <circle cx="495" cy="195" r="5" fill="#b0b0b0" />
+        <circle cx="485" cy="195" r="4" fill="#c0c0c0" />
+        <circle cx="490" cy="200" r="3" fill="#909090" />
+      </g>
+    </g>
+
+    <!-- ====== HEAD & NECK ====== -->
+    <g id="head-and-neck">
+      <!-- Neck Blend to Shell -->
+      <path d="M 220 250 L 220 310 L 180 310 L 180 250 Z" fill="url(#head-skin)" opacity="0.8" />
+      
+      <!-- Main Head Shape -->
+      <path d="M 190 230 C 150 220, 110 230, 80 250 C 70 255, 65 260, 70 265 C 80 270, 100 275, 120 280 C 150 290, 190 300, 210 280 C 215 260, 210 240, 190 230 Z" fill="url(#head-skin)" />
+      
+      <!-- Head Underbelly (Throat) -->
+      <path d="M 130 280 C 160 300, 200 305, 210 280 C 190 320, 140 310, 120 290 Z" fill="#2d3818" opacity="0.6" />
+
+      <!-- Beak (Upper & Lower) -->
+      <g id="beak">
+        <!-- Upper Beak -->
+        <path d="M 80 250 C 70 255, 65 260, 70 263 Q 85 258 100 255 Z" fill="#d4c096" />
+        <!-- Lower Beak (Serrated Edge) -->
+        <path d="M 70 263 L 72 267 L 74 263 L 76 267 L 78 263 C 80 270, 100 275, 120 280 C 110 285, 90 285, 75 275 Z" fill="#b8a478" />
+        <!-- Beak Highlight -->
+        <path d="M 75 255 C 70 258, 68 260, 70 263" stroke="#f2e8c9" stroke-width="1.5" fill="none" />
+      </g>
+
+      <!-- Nostril -->
+      <ellipse cx="82" cy="256" rx="2.5" ry="1.5" fill="#1a1308" transform="rotate(-15 82 256)" />
+
+      <!-- Eye -->
+      <g id="eye">
+        <!-- Eye Socket Recess -->
+        <ellipse cx="115" cy="242" rx="8" ry="9" fill="#1f2e11" opacity="0.6" />
+        <!-- Eye Globe -->
+        <circle cx="115" cy="242" r="6" fill="url(#eye-grad)" />
+        <!-- Pupil -->
+        <circle cx="115" cy="242" r="3.5" fill="#000000" />
+        <!-- Iris Detail (Golden Fleck) -->
+        <circle cx="114" cy="241" r="2" fill="#5a4a2c" />
+        <!-- Catchlight (Highlight) -->
+        <circle cx="113" cy="240" r="2" fill="#ffffff" />
+        <circle cx="116" cy="243" r="0.8" fill="#ffffff" opacity="0.7" />
+      </g>
+
+      <!-- Pre-frontal Scale (Unique to Green Sea Turtles) -->
+      <g id="prefrontal-scale">
+        <path d="M 120 235 C 145 220, 165 225, 165 245 C 155 260, 130 265, 120 255 Z" fill="url(#head-skin)" />
+        <path d="M 125 240 C 140 230, 155 235, 160 245 C 150 250, 135 255, 125 245 Z" fill="#7b923c" opacity="0.5" />
+        <!-- Prefrontal Seam -->
+        <path d="M 120 235 C 140 240, 150 250, 145 260" stroke="#1f2e11" stroke-width="2" fill="none" opacity="0.8" />
+      </g>
+
+      <!-- Head Scales / Texture -->
+      <g fill="none" stroke="#1f2e11" stroke-width="1.5" opacity="0.6">
+        <path d="M 135 260 Q 140 255 145 260" />
+        <path d="M 125 265 Q 130 260 135 265" />
+        <path d="M 145 250 Q 150 245 155 250" />
+        <path d="M 155 255 Q 160 250 165 255" />
+        <path d="M 140 270 Q 145 265 150 270" />
+        <path d="M 155 275 Q 160 270 165 275" />
+        <path d="M 170 260 Q 175 255 180 260" />
+        <path d="M 185 250 Q 190 245 195 250" />
+      </g>
+    </g>
+
+    <!-- ====== FRONT FLIPPER ====== -->
+    <g id="front-flipper">
+      <!-- Main Flipper Shape -->
+      <path d="M 220 310 C 250 320, 360 430, 430 480 C 420 490, 390 490, 370 480 C 310 460, 260 420, 210 370 C 190 350, 200 330, 220 310 Z" fill="url(#flipper-front)" />
+      
+      <!-- Flipper Underside Shadow -->
+      <path d="M 220 310 C 250 320, 360 430, 430 480 C 420 490, 390 490, 370 480 C 310 460, 260 420, 210 370 C 250 380, 300 450, 370 470 Z" fill="#000000" opacity="0.4" />
+
+      <!-- Flipper Topside Highlight -->
+      <path d="M 220 310 C 250 320, 360 430, 430 480 C 350 430, 250 340, 230 320 Z" fill="#ffffff" opacity="0.15" />
+
+      <!-- Wrist / Elbow Joint Crease -->
+      <path d="M 230 330 C 270 370, 310 410, 290 430 C 250 390, 220 360, 210 340 Z" fill="#1f2c10" opacity="0.6" />
+
+      <!-- Flipper Scales -->
+      <g fill="none" stroke="#2e3b1c" stroke-width="2" opacity="0.7">
+        <!-- Leading Edge Scales -->
+        <path d="M 270 350 Q 290 360 280 380" />
+        <path d="M 310 390 Q 330 400 320 420" />
+        <path d="M 360 430 Q 380 440 370 460" />
+        <path d="M 400 455 Q 420 465 410 480" />
+        
+        <!-- Trailing Edge Scales -->
+        <path d="M 240 360 Q 260 370 250 390" />
+        <path d="M 270 410 Q 290 420 280 440" />
+        <path d="M 310 450 Q 330 460 320 475" />
+        
+        <!-- Central Mid-Flipper Scales -->
+        <path d="M 260 370 Q 280 380 270 400" stroke-width="1.5" />
+        <path d="M 320 420 Q 340 430 330 450" stroke-width="1.5" />
+        <path d="M 370 455 Q 390 465 380 480" stroke-width="1.5" />
+      </g>
+
+      <!-- Front Claw (Male characteristic) -->
+      <g id="front-claw">
+        <path d="M 425 475 Q 435 465 440 470 Q 435 480 425 485 Z" fill="#d4c096" />
+        <path d="M 430 475 Q 435 470 438 472" stroke="#f2e8c9" stroke-width="1" fill="none" />
+      </g>
+    </g>
+  </g>
+</svg>
